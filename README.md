@@ -1,5 +1,9 @@
 # **Lando Pull**
 
+> **Retired.** Lando Pull is retired and no longer maintained. Existing versions remain available for compatibility. Use a maintained, project-specific workflow for database and file transfers.
+>
+> [npm package](https://www.npmjs.com/package/@sp-packages/lando-pull) · Final release **v1.4.3**. The original documentation follows for reference.
+
 <p align="center"><i>A CLI tool for syncing remote databases and files to your local Lando environment.</i></p>
 
 <p align="center">
